@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Databases & Local Logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.system_generated/
+
+# OS Files
+.DS_Store
+Thumbs.db
