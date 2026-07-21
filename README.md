@@ -1,115 +1,485 @@
-# Inventra — Enterprise AI Supply Chain Operating System
+# Inventra
 
-![Inventra Enterprise Banner](https://img.shields.io/badge/Inventra-v1.0.0--RC1-cyan?style=for-the-badge&logo=fastapi)
-![License](https://img.shields.io/badge/License-Enterprise-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/Build-Passing--100%25-emerald?style=for-the-badge)
-
-**Inventra** is a world-class, production-grade **Enterprise AI Supply Chain Operating System** designed for global enterprise supply chains. It combines multi-tenant procurement, Strategic Sourcing (RFI/RFQ/RFP), Contract Lifecycle Management (CLM), Warehouse Management (WMS 2D/3D Digital Twin), Transportation Management (TMS & Fleet Telematics), Flagship Global Control Tower, C-suite Boardroom Decision Intelligence, What-If Scenario Simulators, Enterprise Integration Hub (MuleSoft/Boomi parity), Datadog-grade Observability, SOC Security, and Commercial SaaS Platform capabilities.
-
----
-
-## 🌟 Master Platform Matrix (Phases 1 – 8 Complete)
-
-| Phase | Core Domain | Key Features & Highlights | Status |
-| :--- | :--- | :--- | :--- |
-| **Phase 1** | **Foundation & Command Center** | Multi-tenant FastAPI core, OAuth2/JWT RBAC, Next.js 15 Glassmorphism UI, Recharts & Interactive Map | **COMPLETE** |
-| **Phase 2** | **Procurement & Strategic Sourcing** | Supplier 360, RFI/RFQ/RFP weighted bid scoring, Total Landed Cost (TLC), Contract CLM, 3-Way OCR Invoice Matcher | **COMPLETE** |
-| **Phase 3** | **WMS & Digital Twin** | Interactive 2D/3D Warehouse Canvas, AGV Robot animation, Dynamic Slotting, Wave Picking TSP Route Optimizer, GS1 Barcode/RFID | **COMPLETE** |
-| **Phase 4** | **Logistics & Control Tower** | Flagship Global Control Tower, TMS Multi-modal Carbon Optimizer, Fleet Telematics, Live Shipment Milestones, IoT Sensor Stream | **COMPLETE** |
-| **Phase 5** | **Executive Decision Platform** | Boardroom Cockpit (94.4 Health), What-If Digital Scenario Simulator, Cost-to-Serve Finance, ESG Carbon Analytics, AI Board Brief Generator | **COMPLETE** |
-| **Phase 6** | **Integration Platform & Developer Hub** | Integration Hub (SAP, Oracle, Salesforce, Slack), Visual Workflow AI Generator, Event Bus DLQ, Webhooks, API Keys, Universal Semantic Search | **COMPLETE** |
-| **Phase 7** | **Platform Operations & Observability** | Datadog Observability (42.5ms p95), SOC Threat Sentinels, SOC2/ISO Compliance (98.5%), Incident Command (RPO: 5m), LLMOps | **COMPLETE** |
-| **Phase 8** | **Commercial SaaS & Release Candidate** | Stripe Billing ($142.5k MRR), App Marketplace, White-Labeling, Docker/K8s Manifests, Product Tour, 100% Release Readiness Score | **COMPLETE** |
+<p align="center">
+  <h3 align="center">Enterprise AI Supply Chain Operating System</h3>
+  <p align="center">
+    An AI-powered enterprise platform that unifies procurement, warehouse management, transportation, executive intelligence, and intelligent automation into a single modern supply chain operating system.
+  </p>
+</p>
 
 ---
 
-## 🚀 Key Modules & Functional Workspaces
+## Overview
 
-### 1. Executive Boardroom & Command Center
-- **Global Control Tower:** Flagship interactive world map with animated shipment vectors, global node hubs (Rotterdam, Hamburg, Frankfurt, Munich), weather/risk layers, and real-time telemetry.
-- **Boardroom Executive Cockpit:** Global KPI wall, composite supply chain health score gauge (94.4/100), regional scorecards, and strategic objectives.
-- **Digital What-If Scenario Simulator:** Interactive disruption simulator with sliders for port closures, fuel price surges (+50%), and supplier outages, calculating Revenue loss ($420k), EBITDA impact (-$600k), and OTIF reduction (-3.2%).
+**Inventra** is a production-grade Enterprise AI Supply Chain Operating System designed to manage the complete lifecycle of modern supply chain operations—from strategic procurement and supplier collaboration to warehouse execution, transportation management, executive decision intelligence, and enterprise platform operations.
 
-### 2. Enterprise Procurement & Strategic Sourcing
-- **Strategic Sourcing (RFI / RFQ / RFP):** Multi-attribute weighted bid scoring, Total Landed Cost (TLC) calculator, and automated vendor comparisons.
-- **Contract Management & CLM:** Risk sentinel scanning auto-renewal clauses, contract value compliance, and risk flags.
-- **3-Way Match & OCR Exception Queue:** Automated 3-way matching between POs, Goods Receipts, and Invoices with OCR exception queues.
+Built using modern enterprise architecture principles, Inventra combines operational workflows, AI-driven decision support, real-time analytics, workflow automation, observability, and commercial SaaS capabilities into a unified platform.
 
-### 3. WMS & Warehouse Digital Twin
-- **Interactive 2D/3D Digital Twin Canvas:** Real-time warehouse topology heatmap, zone capacity gauges, and AGV robot path animations.
-- **Wave Picking & Route Optimizer:** Traveling Salesperson Problem (TSP) pick route optimizer reducing picker travel distance by 32.5%.
-- **Barcode & RFID Scanning Platform:** GS1-128 barcode parsing, handheld scanner console, and RFID tag reader streams.
-
-### 4. Logistics & Fleet Intelligence
-- **TMS & Multi-Modal Carbon Optimizer:** Multimodal route optimizer balancing cost, transit time, HOS limits, and $CO_2$ emissions (240kg $CO_2$ saved).
-- **Fleet Telematics & HOS Board:** Vehicle registry, battery/fuel telemetry, odometer tracking, and driver Hours of Service (HOS) compliance.
-- **IoT Telemetry Stream Monitor:** Real-time cold-chain temperature (°C), humidity, door status, and shock (G-force) alerts.
-
-### 5. Enterprise Integration Hub & Developer Platform
-- **Native Connectors Library:** Pre-built integration connectors for SAP S/4HANA, Oracle ERP, Salesforce, Shopify Plus, Stripe, and Slack.
-- **Visual Workflow Automation Engine:** Drag-and-drop node graph builder with AI natural language workflow generator (*"When PO approved over $50k, post to Slack and sync to SAP"*).
-- **Universal Semantic Search Engine:** Multi-domain vector search querying across SKUs, Suppliers, Shipments, Contracts, Invoices, and Documents.
-
-### 6. Operations, Observability & Security
-- **Observability Center:** Datadog/Grafana style system health (99.99%), API p95 latency (42.5ms), trace span waterfall, and Redis cache hit rate metrics (98.4%).
-- **Security Operations Center (SOC):** Threat sentinels, Geo-IP brute-force login blocking, SAML 2.0 / Okta / Azure AD Single Sign-On (SSO), and MFA policy rules.
-- **Compliance & Audit Center:** SOC2 Type II, ISO 27001, and GDPR readiness scorecard (98.5%).
+The platform is inspired by enterprise solutions such as SAP S/4HANA, Oracle Fusion SCM, Blue Yonder, Kinaxis, Microsoft Dynamics 365 Supply Chain, and ServiceNow while leveraging modern technologies including FastAPI, Next.js 15, PostgreSQL, Redis, Docker, and AI-powered services.
 
 ---
 
-## 🛠️ Architecture & Tech Stack
+# Key Highlights
 
-### Backend
-- **Framework:** FastAPI Clean Architecture (Python 3.11 / 3.12)
-- **Database:** SQLAlchemy 2 Async Engine with SQLite / PostgreSQL
-- **Security:** OAuth2 JWT bearer authentication, multi-tenant isolation, RBAC
-- **AI Engine:** XGBoost, Prophet, Custom Heuristic Optimizers (TSP, Slotting, TLC, Cost-to-Serve)
-
-### Frontend
-- **Framework:** Next.js 15 (App Router, React 19, TypeScript)
-- **Styling:** Tailwind CSS 3.4 + Glassmorphism design system (`.glass-panel`, `.glow-cyan`)
-- **Icons & Animation:** Lucide React & Framer Motion
+* Enterprise Multi-Tenant SaaS Architecture
+* AI-Powered Supply Chain Intelligence
+* Strategic Procurement & Supplier Management
+* Warehouse Management System (WMS)
+* Interactive Warehouse Digital Twin
+* Transportation Management System (TMS)
+* Fleet & IoT Telemetry
+* Global Supply Chain Control Tower
+* Executive Decision Intelligence
+* Financial & Cost-to-Serve Analytics
+* ESG & Sustainability Dashboard
+* Enterprise Workflow Automation
+* Integration Platform & Developer Portal
+* AI Copilot & Natural Language Search
+* Security Operations Center (SOC)
+* Enterprise Observability Platform
+* Commercial SaaS Platform
+* White-Label Branding
+* Marketplace & Connector Ecosystem
+* Docker & Kubernetes Ready
 
 ---
 
-## 💻 Getting Started Locally
+# Platform Modules
 
-### Prerequisites
-- Python 3.11+
-- Node.js 20+
-- Git
+## Enterprise Foundation
 
-### 1. Backend Setup (FastAPI)
-```bash
-cd apps/api
-pip install -r requirements.txt
-python -m uvicorn src.main:app --reload --port 8000
+* Multi-Tenant Architecture
+* JWT Authentication
+* Role-Based Access Control (RBAC)
+* Organization Management
+* Audit Logging
+* API Gateway
+* Event-Driven Architecture
+* Enterprise Dashboard
+
+---
+
+## Procurement & Strategic Sourcing
+
+* Supplier Management
+* Vendor Scorecards
+* RFI / RFQ / RFP Management
+* Bid Evaluation
+* Purchase Requests
+* Purchase Orders
+* Contract Lifecycle Management
+* Invoice Intelligence
+* OCR Invoice Matching
+* Supplier Portal
+
+---
+
+## Warehouse Management System (WMS)
+
+* Multi-Warehouse Network
+* Warehouse Hierarchy
+* Zone, Aisle, Rack & Bin Management
+* Inventory Operations
+* Receiving & Putaway
+* Wave Picking
+* Batch Picking
+* Cycle Counting
+* Barcode & QR Management
+* RFID Support
+* Packing Stations
+* Dock Scheduling
+* Yard Management
+* Labor Management
+* Equipment Management
+
+---
+
+## Warehouse Digital Twin
+
+* Interactive Warehouse Canvas
+* Live Rack Visualization
+* Heatmaps
+* AGV Robot Simulation
+* Picker Tracking
+* Bin Occupancy
+* Inventory Density
+* AI Slotting Optimization
+* Equipment Health Monitoring
+
+---
+
+## Transportation Management System
+
+* Shipment Planning
+* Load Building
+* Freight Optimization
+* Multi-Modal Transport
+* Carrier Management
+* Customs Workflow
+* Route Optimization
+* Delivery Scheduling
+* Reverse Logistics
+* Proof of Delivery
+
+---
+
+## Fleet Management
+
+* Vehicle Registry
+* Driver Management
+* Fleet Health
+* Fuel Tracking
+* Vehicle Maintenance
+* GPS Tracking
+* Driver Assignment
+* IoT Sensor Integration
+* Fleet Utilization Analytics
+
+---
+
+## Global Supply Chain Control Tower
+
+* Interactive Global Map
+* Live Shipment Tracking
+* Fleet Visibility
+* Supply Chain Risk Monitoring
+* Executive KPI Wall
+* Weather & Traffic Layers
+* Critical Alert Streams
+* Network Health Dashboard
+
+---
+
+## Executive Intelligence
+
+* Executive Cockpit
+* Business Scorecards
+* Supply Chain Health Score
+* Cost-to-Serve Analytics
+* Working Capital Analysis
+* Cash Conversion Cycle
+* Executive Reports
+* Strategic KPIs
+
+---
+
+## Scenario Planning
+
+* Digital What-If Simulator
+* Supplier Failure Simulation
+* Port Closure Analysis
+* Demand Surge Simulation
+* Revenue Impact Forecast
+* EBITDA Analysis
+* OTIF Prediction
+* AI Recommendations
+
+---
+
+## ESG & Sustainability
+
+* Scope 1 / 2 / 3 Carbon Tracking
+* Green Logistics Analytics
+* Supplier ESG Ratings
+* Sustainability KPIs
+* Emissions Dashboard
+* Carbon Reduction Planning
+
+---
+
+## Enterprise Integration Platform
+
+* SAP Integration
+* Oracle ERP Integration
+* Salesforce Connector
+* Shopify Connector
+* Slack Integration
+* Stripe Integration
+* Webhooks
+* Event Bus
+* Dead Letter Queue
+* Workflow Automation
+* Developer Portal
+* API Management
+
+---
+
+## Enterprise Platform Operations
+
+### Observability
+
+* Distributed Tracing
+* API Performance Metrics
+* Infrastructure Health
+* Service Dependency Mapping
+* Redis Metrics
+* Error Analytics
+
+### Security Operations Center
+
+* Threat Detection
+* Login Analytics
+* Geo-IP Monitoring
+* MFA Policies
+* SSO (SAML/OIDC)
+* Secret Management
+
+### Compliance
+
+* SOC 2
+* ISO 27001
+* GDPR
+* Audit Readiness
+* Evidence Management
+
+### Incident Management
+
+* Incident Dashboard
+* Runbooks
+* On-Call Scheduling
+* Disaster Recovery
+* Backup Verification
+
+---
+
+## Commercial SaaS Platform
+
+* Subscription Plans
+* Organization Billing
+* Seat Management
+* Marketplace
+* White-Label Branding
+* Custom Domains
+* Product Tours
+* Release Readiness Dashboard
+
+---
+
+# Artificial Intelligence
+
+Inventra integrates AI throughout the platform instead of isolating it into a single module.
+
+Capabilities include:
+
+* Demand Forecasting
+* Inventory Optimization
+* Dynamic Slotting
+* Route Optimization
+* ETA Prediction
+* Carbon Optimization
+* Executive Report Generation
+* Scenario Simulation
+* Workflow Generation
+* Semantic Search
+* AI Copilot
+* Natural Language Analytics
+* Supply Chain Risk Prediction
+* Equipment Predictive Maintenance
+* Supplier Intelligence
+
+---
+
+# Technology Stack
+
+## Frontend
+
+* Next.js 15
+* React
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+* React Query
+* React Hook Form
+* Zod
+* Recharts
+* ECharts
+
+## Backend
+
+* FastAPI
+* SQLAlchemy
+* Alembic
+* PostgreSQL
+* Redis
+* Pydantic
+* JWT Authentication
+
+## AI & Analytics
+
+* OpenAI APIs
+* LangGraph
+* Scikit-learn
+* Prophet
+* Vector Search
+* Natural Language Processing
+
+## Infrastructure
+
+* Docker
+* Docker Compose
+* Kubernetes
+* GitHub Actions
+* Nginx
+
+---
+
+# Architecture
+
+Inventra follows modern enterprise architecture principles.
+
+* Clean Architecture
+* Domain-Driven Design
+* Repository Pattern
+* Service Layer
+* Modular Monolith
+* Event-Driven Communication
+* Multi-Tenant SaaS
+* RESTful APIs
+* AI Service Layer
+
+---
+
+# Core Platform Features
+
+* Enterprise Authentication
+* Multi-Tenant Organizations
+* Advanced Role-Based Permissions
+* Workflow Automation
+* AI Copilot
+* Executive Analytics
+* Semantic Search
+* Integration Marketplace
+* Enterprise Notifications
+* Event Bus
+* Audit Trails
+* Feature Flags
+* White-Label Configuration
+
+---
+
+# Security
+
+* JWT Authentication
+* Role-Based Access Control
+* MFA Policies
+* SSO Ready
+* Audit Logging
+* Secure API Keys
+* Secret Vault
+* Compliance Controls
+* Data Encryption
+* Session Management
+
+---
+
+# Performance
+
+* Optimized SQL Queries
+* Redis Caching
+* Background Processing
+* Lazy Loading
+* API Pagination
+* Optimistic Locking
+* Bulk Operations
+* Production Build Optimization
+
+---
+
+# Testing
+
+The platform includes comprehensive verification across all major domains.
+
+* Backend Service Tests
+* API Validation
+* Database Validation
+* AI Service Tests
+* Integration Testing
+* Build Verification
+* Release Readiness Checks
+
+---
+
+# Project Structure
+
+```text
+Inventra
+├── apps
+│   ├── api
+│   └── web
+├── docs
+├── docker
+├── infrastructure
+├── scripts
+├── docker-compose.yml
+├── README.md
+└── LICENSE
 ```
-FastAPI Interactive Docs will be live at `http://localhost:8000/api/v1/docs`.
-
-### 2. Frontend Setup (Next.js 15)
-```bash
-cd apps/web
-npm install
-npm run dev
-```
-The Command Center dashboard will be live at `http://localhost:3000`.
-
-### 3. Run Master Test Suite Across All 8 Phases
-```bash
-python apps/api/test_all_phases_master.py
-```
 
 ---
 
-## 📦 Containerized Deployment (Docker & Kubernetes)
+# Enterprise Capabilities
 
-### Docker Compose
-```bash
-docker-compose up --build -d
-```
+* End-to-End Supply Chain Management
+* AI Decision Intelligence
+* Warehouse Digital Twin
+* Transportation Intelligence
+* Executive Analytics
+* Enterprise Automation
+* Commercial SaaS Platform
+* Security & Compliance
+* Developer Platform
+* Production Operations
 
 ---
 
-## 📜 License
-Enterprise License — Proprietary Supply Chain Operating System.
+# Project Statistics
+
+* 8 Major Enterprise Development Phases
+* Enterprise Multi-Tenant Architecture
+* AI-Powered Decision Platform
+* Production-Ready SaaS Foundation
+* Modular Domain-Driven Design
+* Hundreds of REST API Endpoints
+* Extensive Enterprise Database Model
+* Real-Time Dashboards
+* Workflow Automation Engine
+* Enterprise Security & Compliance Platform
+
+---
+
+# Future Enhancements
+
+Potential future improvements include:
+
+* Native Mobile Applications
+* Advanced Digital Twin Visualization
+* Additional ERP Connectors
+* Enhanced AI Agents
+* Multi-Cloud Deployment
+* Advanced Predictive Analytics
+* Enterprise Data Lake Integration
+
+---
+
+# Contributing
+
+Contributions, ideas, and improvements are welcome. Feel free to open an issue or submit a pull request to help enhance the platform.
+
+---
+
+# License
+
+This project is licensed under the **MIT License**.
+
+---
+
+# Acknowledgements
+
+Inventra draws inspiration from modern enterprise supply chain and business platforms including SAP, Oracle Fusion, Microsoft Dynamics 365, Blue Yonder, Kinaxis, ServiceNow, and other industry-leading enterprise solutions while being designed and implemented as an original educational and engineering showcase.
+
+---
+
+<p align="center">
+<strong>Inventra v1.0.0</strong><br/>
+Enterprise AI Supply Chain Operating System
+</p>
